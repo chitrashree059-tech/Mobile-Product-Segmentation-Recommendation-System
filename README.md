@@ -332,39 +332,49 @@ Provides interactive Plotly visualisations for exploring:
 
 ## Project Structure
 
-Important Project Files
-app.py - Main Streamlit application.
-mobile_segmentation_recommendation.ipynb - Data preprocessing, EDA, clustering, recommendation development, and model evaluation.
-Mobile Reviews Sentiment null.csv - Original raw dataset.
-Mobile_Reviews_Cleaned_Final.csv - Final cleaned and feature-engineered review-level dataset.
-Mobile_Product_Segmentation_Final.csv - Product-level segmentation results.
-Mobile_Product_Deployment.csv - Clean product-level dataset used by the Streamlit application.
-kmeans_model.pkl - Trained final K=4 K-Means model.
-clustering_scaler.pkl - StandardScaler fitted for clustering.
-recommendation_scaler.pkl - StandardScaler fitted for the recommendation pipeline.
-recommendation_features.pkl - Ordered feature configuration used by the recommendation system.
-mobile_dashboard_banner.png - Executive Overview dashboard visual.
-requirements.txt - Required Python packages.
-.gitignore - Files and folders excluded from Git version control.
+## Important Project Files
 
+- `app.py` - Main Streamlit application.
+- `mobile_segmentation_recommendation.ipynb` - Data preprocessing, EDA, clustering, recommendation development, and model evaluation.
+- `Mobile Reviews Sentiment null.csv` - Original raw dataset.
+- `Mobile_Reviews_Cleaned_Final.csv` - Final cleaned and feature-engineered review-level dataset.
+- `Mobile_Product_Segmentation_Final.csv` - Product-level segmentation results.
+- `Mobile_Product_Deployment.csv` - Product-level dataset used by the Streamlit application.
+- `kmeans_model.pkl` - Trained final K=4 K-Means model.
+- `clustering_scaler.pkl` - StandardScaler fitted for clustering.
+- `recommendation_scaler.pkl` - StandardScaler fitted for the recommendation pipeline.
+- `recommendation_features.pkl` - Feature configuration used by the recommendation system.
+- `mobile_dashboard_banner.png` - Executive Overview banner.
+- `requirements.txt` - Required Python packages.
+- `.gitignore` - Git exclusions.
 
-How to Run the Project
-1. Create a Virtual Environment
-PowerShell
+## How to Run the Project
+
+### 1. Create a Virtual Environment
+
+```powershell
 python -m venv .venv
-2. Activate the Virtual Environment on Windows PowerShell
-PowerShell
+```
+
+### 2. Activate the Virtual Environment on Windows PowerShell
+
+```powershell
 .\.venv\Scripts\Activate.ps1
-3. Install the Required Packages
-PowerShell
+```
+
+### 3. Install the Required Packages
+
+```powershell
 python -m pip install -r requirements.txt
-4. Run the Streamlit Application
-PowerShell
+```
+
+### 4. Run the Streamlit Application
+
+```powershell
 python -m streamlit run app.py
+```
 
 The Streamlit application will then be available through the local address displayed in the terminal.
-
-### One important Markdown detail Because the README itself contains code fences, paste the whole section carefully and make sure each command block has both its opening and closing triple backticks.
 
 ## Key Business Insights
 
