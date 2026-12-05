@@ -1,0 +1,23 @@
+brand,model,average_price_usd,average_rating,battery_rating,camera_rating,performance_rating,design_rating,display_rating,average_helpful_votes,review_count,final_cluster,segment_name
+Apple,iPhone 13,1083.94,3.15,2.75,2.75,2.77,2.77,2.71,3.74,1767,1,Premium - Higher Feature Ratings
+Apple,iPhone 14,1077.61,3.18,2.74,2.78,2.72,2.77,2.76,3.69,1788,1,Premium - Higher Feature Ratings
+Apple,iPhone 15 Pro,1076.76,3.08,2.68,2.71,2.66,2.68,2.69,3.57,1793,0,Premium - Lower Feature Ratings
+Apple,iPhone SE,1082.58,3.1,2.73,2.7,2.73,2.69,2.74,3.58,1796,2,Strong and Balanced Features
+Google,Pixel 6,801.08,3.11,2.71,2.71,2.69,2.71,2.72,3.69,2379,3,Value - Moderate Features
+Google,Pixel 7a,799.32,3.12,2.72,2.73,2.73,2.72,2.75,3.62,2468,2,Strong and Balanced Features
+Google,Pixel 8,791.93,3.12,2.73,2.72,2.69,2.74,2.74,3.6,2387,2,Strong and Balanced Features
+Motorola,Edge 50,515.42,3.09,2.67,2.7,2.7,2.69,2.71,3.63,2315,3,Value - Moderate Features
+Motorola,Moto G Power,510.95,3.12,2.72,2.71,2.72,2.72,2.72,3.65,2351,2,Strong and Balanced Features
+Motorola,Razr 40,511.8,3.1,2.71,2.68,2.73,2.72,2.72,3.63,2395,3,Value - Moderate Features
+OnePlus,OnePlus 11R,671.23,3.11,2.7,2.71,2.71,2.7,2.72,3.65,2433,3,Value - Moderate Features
+OnePlus,OnePlus 12,668.51,3.13,2.73,2.75,2.72,2.72,2.71,3.7,2323,2,Strong and Balanced Features
+OnePlus,OnePlus Nord 3,671.19,3.14,2.73,2.73,2.74,2.68,2.74,3.66,2380,2,Strong and Balanced Features
+Realme,Realme 12 Pro,407.68,3.14,2.72,2.71,2.76,2.73,2.76,3.72,3535,2,Strong and Balanced Features
+Realme,Realme Narzo 70,404.1,3.12,2.74,2.73,2.75,2.71,2.73,3.61,3597,2,Strong and Balanced Features
+Samsung,Galaxy A55,894.14,3.09,2.72,2.68,2.66,2.69,2.65,3.66,1788,0,Premium - Lower Feature Ratings
+Samsung,Galaxy Note 20,887.77,3.14,2.74,2.73,2.76,2.75,2.73,3.68,1789,1,Premium - Higher Feature Ratings
+Samsung,Galaxy S24,882.41,3.07,2.68,2.66,2.65,2.68,2.67,3.6,1761,0,Premium - Lower Feature Ratings
+Samsung,Galaxy Z Flip,886.56,3.13,2.73,2.74,2.75,2.69,2.74,3.64,1714,2,Strong and Balanced Features
+Xiaomi,Mi 13 Pro,458.97,3.09,2.7,2.7,2.67,2.67,2.71,3.66,2445,3,Value - Moderate Features
+Xiaomi,Poco X6,457.49,3.12,2.71,2.73,2.76,2.76,2.72,3.55,2326,2,Strong and Balanced Features
+Xiaomi,Redmi Note 13,459.74,3.11,2.72,2.72,2.72,2.71,2.7,3.63,2470,3,Value - Moderate Features
